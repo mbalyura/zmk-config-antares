@@ -22,7 +22,7 @@
 		triggers-per-rotation = <20>;
 
 		left_config {
-			triggers-per-rotation = <30>; // one volume tap per detent
+				triggers-per-rotation = <15>; // Four EC11 transitions per volume tap.
 		};
 
 		right_config {
